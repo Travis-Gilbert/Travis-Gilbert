@@ -1,40 +1,43 @@
----
-name: Travis Gilbert
-type: ML Engineer
-ambition: >-
-  Solve interesting problems. Optimize those solutions. Optimize those optimizations. Repeat.
----
+I'm a software engineer from Flint, Michigan. I really like infrastructure, digital and otherwise.
 
-I love infrastructure, digital and otherwise.
+I'm interested in using machine learning to solve problems in computer science, and computer science to solve problems in the physical world. Most of my work is in Rust and Python, with a fair amount of TypeScript.
 
-## Working on now
+Lately, I've been particularly interested in programmable AI systems, databases, computational efficiency, and how we might build software that makes people substantially more capable.
+Theorem
+I created Theorem, a programmable agent harness and computing environment.
 
-**[Theorem](https://github.com/Theoremrs/Theorem-UI.git).** Theorem is a machine learning agent harness designed to improve human capability rather than replacing it. 
+One of the ideas behind Theorem is that you should be able to build your own tools in the course of doing your work. If you spend an afternoon figuring out how to analyze a particular dataset with an AI, you should come away with a method you can inspect, modify, and use again.
 
-**[Django-thoerem](https://github.com/Travis-Gilbert/Django-Theorem.git)** Rust is the runtime. Python is how we improve the runtime. Machine learning and agentic observability, data science, and an experience-to-skill encoder. 
+I'm also interested in what an agent can become over an extended period of time. What should it remember? How should it learn from experience? How much of its identity and accumulated knowledge can persist independently of the language model running it?
 
+Theorem is where I get to investigate these questions.
 
-**[Our Civic Atlas](https://github.com/Travis-Gilbert/our-civic-atlas).** Geospatial planning. Track a set of keys or a multimillion dollar capital project on the same map. Flint is the first city, But you can deploy and map anyplace (as long as that place is a city).
+I maintain the project and its related repositories under @Theoremrs.
+Selected work
+Compute Offload · Rust
 
+A query planner for AI agents. Something I've spent a considerable amount of time thinking about is how much of the work we give language models could be performed more accurately and inexpensively by conventional algorithms. Compute Offload decomposes workloads and determines which computational methods are appropriate for each operation.
 
-GL Fused Gemma 31B - [Graph Language Fusion](ghcr.io/travis-gilbert/theseus-gemma-31b-glfusion:2026-05-29-a31b-runsync-stage2gcc) This is a post-trained Gemma 4 31B that has been graph language fused. 
+Rusty Red · Rust
 
-**[RustyWeb](https://github.com/Travis-Gilbert/RustyWeb).** Search, scrape, and aggregation in Rust, built on DATAWAVE. Connects to RustyRed, Valkey, and Postgres, and composes to the shape of whatever workflow it feeds.
+An embedded graph database. I wanted a database that could represent the relationships between documents, people, concepts, and computational processes while remaining portable enough to carry around as a single file. It also runs in the browser through WebAssembly.
 
-**[compliance-inspection-tracker](https://github.com/Travis-Gilbert/compliance-inspection-tracker).** research triage for land bank compliance staff. CSV in, CSV out, Street View imagery, heuristic vacancy detection.
+Django-Theorem · Python
 
-## Stack
+The machine learning and experimentation infrastructure behind Theorem. This is where I work on evaluating agent behavior, document discovery, distributed computation, and learning from previous outcomes.
 
-Rust · Python (Django, PyTorch) · TypeScript · PostgreSQL/PostGIS  
+Theorem UI · TypeScript
 
-Deploys on Fly.io. Trains on RunPod.
+An exploration of what a computing interface might look like when artificial intelligence is fundamental to how the software operates. I'm particularly interested in the relationship between conversation, documents, programmable interfaces, and applications.
 
-## Contact
+RustyWeb · Rust
 
-Open to ML systems, backend engineering, and agent infrastructure work. If you have an interesting computer science problem outside those, send it anyway.
+A crawler and search engine that builds a searchable graph of web pages and their relationships.
+Other interests
+Computational geometry, architecture, scientific computing, programming languages, optimization, knowledge representation, and the occasional unnecessarily ambitious hardware project.
+Get in touch
+I'm currently available for contract and full-time engineering work. I'm particularly interested in applied machine learning, research engineering, agent infrastructure, and systems programming.
 
-[travisgilbert.me](https://travisgilbert.me) · [1travisgilbert@gmail.com](mailto:1travisgilbert@gmail.com)
+If you have an interesting problem outside of those areas, I'd still love to hear about it.
 
-My day job is a county land bank in Flint. I designed, built, and operate the platform its staff runs on: Django, PostGIS, GraphQL, Next.js, a fifteen-thousand-parcel portfolio, roughly 25,000 indexed properties moving through inspection workflows.  
-
-The rest of the time I work a layer down: databases, runtimes, and the harness coding agents run inside. Rust mostly, Python and TypeScript where they earn it.
+travisgilbert.me · 1travisgilbert@gmail.com
