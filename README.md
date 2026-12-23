@@ -7,7 +7,7 @@
 
 I'm a software engineer from Flint, Michigan.
 
-Creator of **[Theorem](https://github.com/Theoremrs)**, designed to reimagine the way that people and computers work together.
+Creator of **[Theorem](https://github.com/Theoremrs)**, designed to reimagine the way that people and computers work together. heavily inspired by J.D. lickliders essay man, computer symbiosis.
 
 `Rust` `Python` `TypeScript` `PyTorch`
 
