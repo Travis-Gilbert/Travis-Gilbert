@@ -5,9 +5,9 @@
 
 ### Hi, I'm Travis.
 
-I'm a software engineer from Flint, Michigan. I like using machine learning to solve problems in computer science, and computer science to solve problems in the physical world.
+I'm a software engineer from Flint, Michigan.
 
-I created **[Theorem](https://github.com/Theoremrs)**, a programmable workspace for people and AI agents. If I spend an afternoon figuring out how to analyze a dataset with an agent, I want to come away with a tool I can inspect, change, and use again.
+Creator of **[Theorem](https://github.com/Theoremrs)**, designed to reimagine the way that people and computers work together.
 
 `Rust` `Python` `TypeScript` `PyTorch`
 
